@@ -1,4 +1,4 @@
-# ARGOS Foco para Windows
+# Argos para Windows
 
 Somente o instalador. Baixe em Releases.
 
